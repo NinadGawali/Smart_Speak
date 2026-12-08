@@ -3,21 +3,21 @@ Smart Speak is an innovative application designed to analyze and evaluate speech
 
 
 ## Instructions to Run the App
-1. **Clone the Repository**: Start by cloning the Smart Speak repository to your local machine.
+1. Clone the Repository: Start by cloning the Smart Speak repository to your local machine.
 
    ```bash
    git clone https://github.com/NinadGawali/Smart_Speak
    ```
-2. **Navigate to the Project Directory**: Change your current directory to the Smart Speak project folder.
+2. Navigate to the Project Directory: Change your current directory to the Smart Speak project folder.
 
    ```bash
     cd Smart_Speak
     ```
-4. **Set Up Environment Variables**: Create a `.env` file in the root directory of the project and add your API keys or any necessary environment variables. For example:
+4. Set Up Environment Variables: Create a `.env` file in the root directory of the project and add your API keys or any necessary environment variables. For example:
     ```
     GEMINI_API_KEY = "your_api_key_here"
     ```
-5. **Create a Virtual Environment**: It is recommended to create a virtual environment to manage dependencies.
+5. Create a Virtual Environment: It is recommended to create a virtual environment to manage dependencies.
 
    ```bash
    python -m venv venv
@@ -48,3 +48,4 @@ Smart Speak is an innovative application designed to analyze and evaluate speech
 - Ensure you have the necessary API keys and permissions to use any external services integrated into the application.
 - The application needs some time to load at first, especially if it is downloading models or dependencies. Please be patient while it initializes.
 - First enter your content that you are delivering then record your speech and then click on the "Transcribe & Analyse" button to get insights into your speaking style.
+
